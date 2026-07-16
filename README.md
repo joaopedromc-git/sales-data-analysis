@@ -131,7 +131,7 @@ outputs/sales_by_month.csv
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/joaopedromc-git/sales-data-analysis.git
 ```
 
 ### 2. Acessar a pasta
