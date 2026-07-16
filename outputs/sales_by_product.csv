@@ -1,0 +1,5 @@
+product,total_sales,revenue,average_ticket,unique_customers
+Python Course,12,7200.0,600.0,12
+Data Analysis Course,11,4950.0,450.0,10
+SQL Course,11,3850.0,350.0,11
+Excel Course,8,2000.0,250.0,8

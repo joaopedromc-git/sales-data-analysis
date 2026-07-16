@@ -1,0 +1,4 @@
+payment_method,total_sales,revenue,average_ticket
+Pix,18,7850.0,436.11
+Credit Card,16,7150.0,446.88
+Debit Card,8,3000.0,375.0

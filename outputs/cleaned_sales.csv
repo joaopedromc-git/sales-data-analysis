@@ -1,0 +1,43 @@
+sale_id,sale_date,seller,team,product,payment_method,sale_value,customer_id,status
+1,2026-01-03,Ana,Alpha,Data Analysis Course,Pix,450.0,1001,Completed
+2,2026-01-04,Carlos,Beta,Python Course,Credit Card,600.0,1002,Completed
+3,2026-01-05,Marina,Alpha,SQL Course,Pix,350.0,1003,Completed
+4,2026-01-07,Pedro,Beta,Excel Course,Debit Card,250.0,1004,Completed
+5,2026-01-08,Julia,Alpha,Python Course,Credit Card,600.0,1005,Completed
+6,2026-01-10,Ana,Alpha,SQL Course,Pix,350.0,1006,Completed
+7,2026-01-12,Carlos,Beta,Data Analysis Course,Credit Card,450.0,1007,Completed
+8,2026-01-14,Marina,Alpha,Excel Course,Pix,250.0,1008,Completed
+9,2026-01-16,Pedro,Beta,Python Course,Credit Card,600.0,1009,Completed
+10,2026-01-18,Julia,Alpha,SQL Course,Debit Card,350.0,1010,Completed
+11,2026-01-20,Ana,Alpha,Data Analysis Course,Pix,450.0,1001,Completed
+12,2026-01-22,Carlos,Beta,Excel Course,Credit Card,250.0,1011,Completed
+13,2026-01-24,Marina,Alpha,Python Course,Pix,600.0,1012,Completed
+14,2026-01-26,Pedro,Beta,SQL Course,Debit Card,350.0,1013,Completed
+16,2026-02-02,Ana,Alpha,Python Course,Pix,600.0,1015,Completed
+17,2026-02-04,Carlos,Beta,SQL Course,Credit Card,350.0,1016,Completed
+18,2026-02-06,Marina,Alpha,Data Analysis Course,Pix,450.0,1017,Completed
+19,2026-02-08,Pedro,Beta,Excel Course,Debit Card,250.0,1018,Completed
+20,2026-02-10,Julia,Alpha,Python Course,Credit Card,600.0,1019,Completed
+21,2026-02-12,Ana,Alpha,SQL Course,Pix,350.0,1020,Completed
+22,2026-02-14,Carlos,Beta,Data Analysis Course,Credit Card,450.0,1021,Completed
+23,2026-02-16,Marina,Alpha,Excel Course,Pix,250.0,1003,Completed
+24,2026-02-18,Pedro,Beta,Python Course,Debit Card,600.0,1022,Completed
+25,2026-02-20,Julia,Alpha,SQL Course,Credit Card,350.0,1023,Completed
+26,2026-02-22,Ana,Alpha,Data Analysis Course,Pix,450.0,1024,Completed
+28,2026-02-26,Marina,Alpha,Python Course,Pix,600.0,1026,Completed
+29,2026-02-28,Pedro,Beta,SQL Course,Debit Card,350.0,1027,Completed
+30,2026-03-02,Julia,Alpha,Data Analysis Course,Credit Card,450.0,1028,Completed
+31,2026-03-04,Ana,Alpha,Python Course,Pix,600.0,1029,Completed
+32,2026-03-06,Carlos,Beta,SQL Course,Credit Card,350.0,1030,Completed
+33,2026-03-08,Marina,Alpha,Data Analysis Course,Pix,450.0,1031,Completed
+34,2026-03-10,Pedro,Beta,Excel Course,Debit Card,250.0,1032,Completed
+35,2026-03-12,Julia,Alpha,Python Course,Credit Card,600.0,1033,Completed
+36,2026-03-14,Ana,Alpha,SQL Course,Pix,350.0,1034,Completed
+37,2026-03-16,Carlos,Beta,Data Analysis Course,Credit Card,450.0,1035,Completed
+38,2026-03-18,Marina,Alpha,Excel Course,Pix,250.0,1036,Completed
+39,2026-03-20,Pedro,Beta,Python Course,Debit Card,600.0,1037,Completed
+40,2026-03-22,Julia,Alpha,SQL Course,Credit Card,350.0,1038,Completed
+41,2026-03-24,Ana,Alpha,Data Analysis Course,Pix,450.0,1039,Completed
+42,2026-03-26,Carlos,Beta,Excel Course,Credit Card,250.0,1040,Completed
+43,2026-03-28,Marina,Alpha,Python Course,Pix,600.0,1041,Completed
+45,2026-03-31,Julia,Alpha,Data Analysis Course,Credit Card,450.0,1043,Completed
